@@ -1,0 +1,18 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: nominaPlus_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: NominaPlus
+      MYSQL_ROOT_PASSWORD: NominaPlus_09072001
+      MYSQL_USER: nominaPlus_user
+      MYSQL_PASSWORD: Darito89
+    ports:
+      - "3307:3306"
+    volumes:
+      - nomina_mysql_data:/var/lib/mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+volumes:
+  nomina_mysql_data:

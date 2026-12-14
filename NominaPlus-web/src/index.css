@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta Corporativa NominaPlus */
+  --color-brand-coral: #ECA38C;
+  --color-brand-blush: #F2C8BF;
+  --color-brand-cream: #F6DFDB;
+  --color-brand-sky: #83C2E5;
+
+  /* Breakpoints adaptativos (Móvil ESS -> Laptop -> Monitor Escritorio) */
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FAF7F6;
+    color: #1E293B;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    overflow-x: hidden;
+  }
+}
+
+/* Utilidad para tablas financieras en pantallas pequeñas */
+@layer utilities {
+  .table-scroll-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
